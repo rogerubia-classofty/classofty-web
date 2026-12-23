@@ -33,6 +33,15 @@ Classofty Indicadors és un mòdul de gestió d'indicadors dissenyat per a direc
 
 ---
 
+## Empreses i blog
+
+- `empreses.html` (servit a `/empreses`) presenta els programes de gestió per a empreses petites.
+- `/blog` porta sempre a l'article més recent. Cada article té la seva pàgina a `blog/`, i els altres surten en petit al costat.
+- Els passos per afegir un article són al principi de `blog/articles.js`.
+- `assets/pagines.css` i `assets/pagines.js` són compartits per aquestes pàgines.
+
+---
+
 ## 🚀 Com accedir?
 
 Visita **[classofty.cat](https://classofty.cat)** per veure la demostració interactiva.

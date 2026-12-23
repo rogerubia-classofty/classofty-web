@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programes de gestió per a empreses petites | Classofty</title>
+<meta name="description" content="Programes de gestió a mida per a tallers, instal·ladors i empreses petites que es porten amb Excel. Amb quota mensual o pagament únic.">
+<link rel="canonical" href="https://classofty.cat/empreses">
+<meta property="og:title" content="Programes de gestió per a empreses petites | Classofty">
+<meta property="og:description" content="Programes de gestió a mida per a tallers, instal·ladors i empreses petites que es porten amb Excel. Amb quota mensual o pagament únic.">
+<meta property="og:url" content="https://classofty.cat/empreses">
+<meta property="og:locale" content="ca_ES">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>try{var s=localStorage.getItem("classofty-theme");if(s)document.documentElement.setAttribute("data-theme",s);}catch(e){}</script>
+<link rel="stylesheet" href="/assets/pagines.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="/" aria-label="Classofty, inici"><span class="logo-mark"></span>Classofty</a>
+    <nav class="nav-links">
+      <a href="/">Instituts</a>
+      <a href="/empreses" aria-current="page">Empreses</a>
+      <a href="/blog">Blog</a>
+    </nav>
+    <button class="theme-btn" id="theme" title="Canvia el tema" aria-label="Canvia el tema">◐</button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Escriu cada dada una sola vegada</h1>
+      <p class="lede">Faig programes de gestió per a empreses petites que ara es porten amb un Excel, una llibreta i un grup de WhatsApp. Primer mirem com treballes. Si amb l'Excel ja en tens prou, t'ho diré.</p>
+      <div class="cta-row"><a class="btn btn-p" href="mailto:rogerubia@classofty.com?subject=Programa%20per%20a%20la%20meva%20empresa">Explica'm com treballes</a><a class="btn btn-s" href="#calcul">Calcula les hores que hi perds</a></div>
+    </div>
+    <div class="flux" id="flux">
+      <p class="flux-cap">Exemple amb dades inventades: una reparació</p>
+      <div class="doc"><b>Pressupost <i>Signat</i></b><span>1234 BCD</span><span>Pastilles de fre</span><span>1,5 h</span></div>
+      <div class="doc"><b>Ordre de feina <i>Sense tornar a escriure</i></b><span>1234 BCD</span><span>Pastilles de fre</span><span>1,5 h</span></div>
+      <div class="doc"><b>Factura <i>Sense tornar a escriure</i></b><span>1234 BCD</span><span>Pastilles de fre</span><span>1,5 h</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <h2>Et sona alguna d'aquestes?</h2>
+    <p class="intro">Són situacions habituals quan una empresa creix i el full de càlcul continua sent el mateix.</p>
+    <div class="casos">
+      <div class="rv"><h3>Taller mecànic</h3><p>Un client truca i has d'aixecar-te per saber si el cotxe està acabat, perquè el full encara diu «pendent de peça».</p></div>
+      <div class="rv"><h3>Instal·ladors i serveis tècnics</h3><p>L'avís entra per WhatsApp, el tècnic hi va i ho resol. Tres setmanes després ningú recorda si es va facturar.</p></div>
+      <div class="rv"><h3>Impressió de roba</h3><p>Una comanda de quaranta samarretes amb sis talles i dos colors, repartida entre tres correus. I l'entrega és divendres.</p></div>
+      <div class="rv"><h3>Magatzem petit</h3><p>L'Excel diu que queden quatre peces. Al prestatge n'hi ha una, i ja n'has promès dues.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="calcul">
+  <div class="wrap">
+    <h2>Quantes hores l'any passes copiant dades?</h2>
+    <p class="intro">Compta les vegades que algú torna a escriure una dada que ja era en un altre lloc. El càlcul es fa al teu navegador i no s'envia enlloc.</p>
+    <div class="calc">
+      <div>
+        <label>Feines o comandes al dia <output id="o1">8</output><input type="range" id="i1" min="1" max="60" value="8"></label>
+        <label>Vegades que es copia cada una <output id="o2">3</output><input type="range" id="i2" min="1" max="8" value="3"></label>
+        <label>Minuts per còpia <output id="o3">2</output><input type="range" id="i3" min="1" max="10" value="2"></label>
+      </div>
+      <div class="res" aria-live="polite"><div class="num" id="num">176</div><p class="muted">hores l'any, amb 220 dies de feina</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <h2>Com treballem</h2>
+    <p class="intro">Comencem per una part petita que puguis provar amb feina de veritat.</p>
+    <ol class="passos">
+      <li class="rv"><h3>M'ensenyes com ho fas ara</h3><p>L'Excel, la llibreta i els missatges, tal com són. Amb això veiem on es perd el temps.</p></li>
+      <li class="rv"><h3>Decidim si val la pena</h3><p>Comparem les hores que hi perds amb el que costaria canviar. Si hi ha un programa ja fet que et va bé, t'ho diré.</p></li>
+      <li class="rv"><h3>Fem la primera part</h3><p>Una de sola, com ara passar del pressupost a la factura. La proves amb uns quants clients abans de continuar.</p></li>
+      <li class="rv"><h3>Hi passem la resta</h3><p>Les feines noves entren al programa i les que ja tens obertes s'acaben amb el sistema antic.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <h2>Dues maneres de pagar-ho</h2>
+    <p class="intro">El preu depèn de la feina que porti el teu cas. Te'l dono per escrit abans de començar.</p>
+    <div class="preus">
+      <div class="rv"><h3>Quota mensual</h3><p>Pagues cada mes mentre el fas servir. Va bé si vols començar amb poca despesa i que el programa vagi canviant amb tu.</p></div>
+      <div class="rv"><h3>Pagament únic</h3><p>El compres una vegada i no tens quota. Va bé si saps què necessites i no esperes gaires canvis.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <h2>Qui hi ha al darrere</h2>
+    <p class="intro">Sóc en Roger. He estat 18 anys professor d'automoció a la formació professional, quatre com a cap de departament. Ara desenvolupo Classofty, que va començar amb eines per a instituts.</p>
+    <p>Escriu-me quatre línies sobre com treballes avui i què et fa perdre més temps.</p>
+    <div class="cta-row"><a class="btn btn-p" href="mailto:rogerubia@classofty.com?subject=Programa%20per%20a%20la%20meva%20empresa">Escriu-me</a><a class="btn btn-s" href="/blog">Llegeix el blog</a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">Classofty · <a href="/privacitat">Política de privacitat</a> · <a href="mailto:rogerubia@classofty.com">rogerubia@classofty.com</a></div>
+</footer>
+<script src="/assets/pagines.js"></script>
+<script>
+(function(){
+  var quiet = matchMedia("(prefers-reduced-motion:reduce)").matches;
+  // Els tres documents s'omplen un darrere l'altre.
+  var docs = [].slice.call(document.querySelectorAll("#flux .doc"));
+  if(quiet) docs.forEach(function(d){ d.classList.add("ple"); });
+  else (function volta(){
+    docs.forEach(function(d){ d.classList.remove("ple"); });
+    docs.forEach(function(d,i){ setTimeout(function(){ d.classList.add("ple"); }, 700 + i*1100); });
+    setTimeout(volta, 9000);
+  })();
+  // Aparició en fer scroll.
+  if(!quiet && "IntersectionObserver" in window){
+    document.body.classList.add("mou");
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }); }, {threshold:.15});
+    document.querySelectorAll(".rv").forEach(function(n){ io.observe(n); });
+  }
+  // Calculadora.
+  var num = document.getElementById("num"), vist = 176, raf;
+  function calcula(){
+    var t = 220/60;
+    [1,2,3].forEach(function(k){ var v = +document.getElementById("i"+k).value; document.getElementById("o"+k).textContent = v; t *= v; });
+    cancelAnimationFrame(raf);
+    (function pas(){
+      vist = quiet || Math.abs(t-vist) < 1 ? t : vist + (t-vist)*.2;
+      num.textContent = Math.round(vist).toLocaleString("ca");
+      if(vist !== t) raf = requestAnimationFrame(pas);
+    })();
+  }
+  [1,2,3].forEach(function(k){ document.getElementById("i"+k).addEventListener("input", calcula); });
+  calcula();
+})();
+</script>
+</body>
+</html>
