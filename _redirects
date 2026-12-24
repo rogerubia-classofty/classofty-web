@@ -1,3 +1,7 @@
+# La portada és la pàgina d'empreses; l'adreça antiga hi porta
+/empreses / 301
+/empreses.html / 301
+
 # /blog ensenya sempre l'article més recent
 /blog /blog/portar-el-taller-amb-un-excel 302
 /blog/ /blog/portar-el-taller-amb-un-excel 302
